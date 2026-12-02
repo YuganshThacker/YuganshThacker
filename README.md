@@ -8,7 +8,7 @@ AI engineer who builds products that move business numbers. Final-year CS at CHA
 - 💳 **[Recoup](https://github.com/YuganshThacker/recoup)**: an AI agent that wins back failed subscription payments on Razorpay APIs. In a 900-case simulation it recovered **75% of failed payments vs 52%** for the platform default, and every money action passes 9 compliance checks the AI cannot skip. *(Razorpay AI Buildathon)*
 - 🧾 **[Payroll Preflight](https://github.com/YuganshThacker/payroll-preflight)**: checks every salary before payday: PF on the new ₹25,000 ceiling, the labour codes' 50% wage rule, ESI, TDS, bank details and bonus approvals. On three simulated 500-person companies it caught **308 of 308 planted errors with 1 false alarm**. An AI reads the approval emails, but every approval must quote the email and fixed rules decide, so spoofed approvers and prompt injection can't release money.
 - 🧮 **[TrueCost](https://github.com/YuganshThacker/true-cost)** ([live calculator](https://yuganshthacker.github.io/true-cost/)): one honest yearly rate for any loan, EMI, credit card or cash advance. A "10% flat" loan is really 17.9% a year, and one "6% fee" cash advance costs merchants 29% to 320% a year depending on how fast they sell. Pure maths, no AI: XIRR, amortisation and Monte Carlo, checked against Razorpay's and Excel's published examples.
-- 🧩 **72 Street Studio**: a no-code builder where business teams describe a research assistant in plain English and get a working, tested one in 20–40 seconds.
+- 🧩 **72 Street Studio**: a no-code builder where business teams describe a research assistant in plain English and get a working, tested one in 20 to 40 seconds.
 
 #### How I work
 
